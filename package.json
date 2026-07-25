@@ -1,0 +1,18 @@
+{
+  "name": "attendance-app",
+  "version": "1.0.0",
+  "description": "Comprehensive attendance management system for teachers and students",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "attendance",
+    "education",
+    "teacher",
+    "student",
+    "management"
+  ],
+  "author": "aikumar5318-pixel",
+  "license": "MIT"
+}
